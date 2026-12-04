@@ -82,7 +82,7 @@ def get_station_index():
     """Return the cached :class:`StationIndex`, loading it from the DB on first use.
 
     The cache lives for the whole process; restart the server after
-    re-running ``load_fuel_stations``.
+    reloading station data.
     """
     global _station_index
     index = _station_index

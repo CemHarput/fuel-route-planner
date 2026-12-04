@@ -3,7 +3,7 @@ import re
 
 from rest_framework import serializers
 
-from routing.fuel_import import CANADIAN_PROVINCES, US_STATE_CODES
+from routing.constants import CANADIAN_PROVINCES, US_STATE_CODES
 from routing.services.locations import (
     KIND_CITY,
     KIND_COORDINATES,

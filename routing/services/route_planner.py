@@ -5,7 +5,7 @@ from decimal import ROUND_HALF_UP, Decimal
 
 from django.conf import settings
 
-from routing.fuel_import import PRICE_QUANTUM
+from routing.constants import PRICE_QUANTUM
 from routing.services.fuel_planner import plan_fuel_stops
 from routing.services.geo import find_corridor_stations
 from routing.services.osrm import fetch_route
