@@ -157,8 +157,10 @@ class LoadFuelStationsCommandTests(TestCase):
 
     def test_non_test_routing_code_does_not_import_network_modules(self):
         pattern = re.compile(r'^\s*(import|from)\s+(requests|urllib|socket)\b', re.MULTILINE)
+        # The OSRM client is the only module allowed to use the network (route API only).
+        network_allowed = {ROUTING_DIR / 'services' / 'osrm.py'}
         for path in ROUTING_DIR.rglob('*.py'):
-            if 'tests' in path.relative_to(ROUTING_DIR).parts:
+            if 'tests' in path.relative_to(ROUTING_DIR).parts or path in network_allowed:
                 continue
             with self.subTest(path=str(path)):
                 self.assertIsNone(pattern.search(path.read_text(encoding='utf-8')))

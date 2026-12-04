@@ -47,6 +47,12 @@ OSRM_BASE_URL = os.getenv('OSRM_BASE_URL', 'https://router.project-osrm.org').rs
 OSRM_PROFILE = os.getenv('OSRM_PROFILE', 'driving')
 OSRM_TIMEOUT_SECONDS = float(os.getenv('OSRM_TIMEOUT_SECONDS', '10'))
 
+# Route fuel planning (constants; tests may change them with override_settings)
+ROUTE_VEHICLE_RANGE_MILES = 500
+ROUTE_MILES_PER_GALLON = 10
+ROUTE_CORRIDOR_MILES = 10
+GEONAMES_POSTAL_PATH = BASE_DIR / 'data' / 'geonames' / 'us-postal-codes.zip'
+
 
 # Application definition
 
@@ -57,6 +63,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'rest_framework',
     'routing.apps.RoutingConfig',
 ]
 
