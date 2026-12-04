@@ -1,0 +1,17 @@
+US	74333	Big Cabin	Oklahoma	OK	Craig	035			36.5381	-95.2208	4
+US	85337	Gila Bend	Arizona	AZ	Maricopa	013			32.9478	-112.7168	4
+US	46802	Fort Wayne	Indiana	IN	Allen	003			41.0700	-85.1500	4
+US	46803	Fort Wayne	Indiana	IN	Allen	003			41.0900	-85.1100	4
+US	74072	South Coffeyville	Oklahoma	OK	Nowata	105			36.9906	-95.6206	4
+US	63101	Saint Louis	Missouri	MO	City of Saint Louis	510			38.6300	-90.1900	4
+US	08831	Monroe	New Jersey	NJ	Middlesex	023			40.3300	-74.4400	4
+US	54660	Tomah	Wisconsin	WI	Monroe	081			43.9800	-90.5000	4
+US	73102	Oklahoma City	Oklahoma	OK	Oklahoma	109			35.4700	-97.5200	4
+US	89301	Ely	Nevada	NV	White Pine	033			39.2500	-114.8900	4
+US	45501	Springfield	Ohio	OH	Clark	023			39.9200	-83.8000	4
+US	45502	Springfield	Ohio	OH	Clark	023			39.9400	-83.8200	4
+US	45999	Springfield	Ohio	OH	Zeta	999			40.5000	-84.5000	4
+US	97301	Salem	Oregon	OR	Marion	047			44.9400	-123.0300	4
+US	97302	Salem	Oregon	OR	Benton	003			44.5000	-123.2000	4
+US	87532	Española	New Mexico	NM	Rio Arriba	039			35.9900	-106.0800	4
+US	00000	Broken Row	Texas	TX	Nowhere	000					1

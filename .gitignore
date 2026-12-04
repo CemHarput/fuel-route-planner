@@ -1,6 +1,7 @@
 # Claude Code local tooling
 .claude/
 CLAUDE.md
+docs/
 
 # Python
 __pycache__/
